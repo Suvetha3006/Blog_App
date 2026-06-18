@@ -1,0 +1,75 @@
+/* src/App.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.blog-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.blog-post {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  flex: 1;
+  min-width: 250px;
+  max-width: 350px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Smooth transition for hover effect */
+}
+
+.blog-post:hover {
+  transform: scale(1.05); /* Slightly enlarge the post */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Enhance shadow */
+}
+
+.blog-title {
+  font-size: 1.5em;
+  color: #007BFF;
+}
+
+.blog-content {
+  font-size: 1em;
+  color: #555;
+  margin-top: 10px; /* Add margin for spacing */
+}
+
+
+.blog-image {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+.blog-details {
+  margin-top: 15px; /* Add spacing above the details section */
+}
+
+
+.extra-content h2,
+.extra-content2 h2,
+.extra-content3 h2 {
+    font-size: 1.8em; /* Adjust size as needed */
+    color:purple; /* Dark color for headings */
+    margin-bottom: 10px; /* Space below heading */
+    border-bottom: 2px solid #e0e0e0; /* Subtle underline */
+    padding-bottom: 5px; /* Space between text and underline */
+}
+
+/* Optional: Change color on hover */
+
+
